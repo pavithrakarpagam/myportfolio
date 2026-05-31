@@ -1,0 +1,85 @@
+<header class="modern-header">
+
+  <!-- LOGO -->
+  <div class="brand">
+
+    <div class="logo-box">
+      <img src="assets/pavi.jpeg" alt="logo">
+    </div>
+
+    <div class="brand-text">
+      <h2>Pavithra C</h2>
+      <span>Full Stack Developer</span>
+    </div>
+
+  </div>
+
+  <!-- MOBILE MENU ICON -->
+
+  <div class="menu-toggle" (click)="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+
+  <!-- NAVIGATION -->
+
+<nav [class.active]="menuOpen">
+
+  <a routerLink="/home"
+     routerLinkActive="active">
+     Home
+  </a>
+
+  <a routerLink="/about"
+     routerLinkActive="active">
+     About
+  </a>
+
+  <a routerLink="/projects"
+     routerLinkActive="active">
+     Projects
+  </a>
+
+  <a routerLink="/skills"
+     routerLinkActive="active">
+     Skills
+  </a>
+
+  <!-- <a routerLink="/contact"
+     routerLinkActive="active">
+     Contact
+  </a> -->
+
+</nav>
+  <!-- RIGHT SIDE -->
+
+  <div class="header-right">
+
+    <!-- SOCIAL ICONS -->
+
+    <div class="social-icons">
+
+<a href="https://www.linkedin.com/in/c-pavithra-054622298"
+   target="_blank"
+   rel="noopener noreferrer">
+
+  <i class="fa-brands fa-linkedin-in"></i>
+
+</a>      <a href="">
+        <i class="fa-brands fa-github"></i>
+      </a>
+
+<a href="https://www.instagram.com/_its_pavi_/" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+    </div>
+
+    <!-- BUTTON -->
+
+<a href="mailto:cpavithra1612003@gmail.com?subject=Job Opportunity - Angular Full Stack Developer&body=Hi Pavithra,%0A%0AI came across your portfolio and would like to discuss a job opportunity with you.%0A%0ARegards,"
+   class="desktop-btn">
+  Hire Me
+</a>
+  </div>
+
+</header>
